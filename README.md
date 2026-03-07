@@ -22,11 +22,17 @@ My goal is to become a Software Engineer in a top MNC and contribute to innovati
 My portfolio includes the following sections:
 
 Home – Introduction with my name and role
+
 About – My background and career objective
+
 Skills – Technical skills categorized into frontend, backend, core subjects, Git, and problem solving
+
 Projects – Detailed explanation of my academic and personal projects
+
 Internships – Internship experiences and learning outcomes
+
 Certifications & Achievements – Certifications and hackathons
+
 Contact – My professional contact information
 
 📂 Projects Included
