@@ -12,9 +12,13 @@ Nalla Narasimha Reddy Group of Educational Societies.
 I enjoy working on:
 
 Software Development
+
 Data Structures and Algorithms
+
 Machine Learning Projects
+
 Problem Solving
+
 My goal is to become a Software Engineer in a top MNC and contribute to innovative technology solutions.
 
 🚀 Portfolio Sections
@@ -53,28 +57,44 @@ A web application for product browsing, cart management, payment options, and or
 
 A simulator demonstrating memory management using the FIFO page replacement algorithm.
 
-🛠 Technologies Used
+🛠 Technologies Known
 
 HTML
+
 CSS
+
 JavaScript
+
 Python
+
 Java
+
 C
+
+C++
+
 Git
+
 Machine Learning
+
 R
-Natural Language Processing
+
+
 
 📈 Future Improvements
 
 Add LeetCode progress tracker
+
 Add GitHub contribution stats
+
 Improve UI with animations
+
 Add project demo videos
 
 📬 Contact
 
  Email: sindhujareddypendyala@gmail.com
+ 
  GitHub: https://github.com/sindhujareddypendyala/
+ 
  LinkedIn: https://www.linkedin.com/in/pendyala-sindhujareddy-a80129316/
