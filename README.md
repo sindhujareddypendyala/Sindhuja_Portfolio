@@ -38,15 +38,19 @@ Contact – My professional contact information
 📂 Projects Included
 
 🔹 Phishing URL Detection
+
 A machine learning based system that detects phishing URLs by analyzing various URL features and classifying them as malicious or legitimate.
 
 🔹 Customer Support Ticket Classification and Routing
+
 An NLP-based system that automatically classifies support tickets and routes them to the appropriate department.
 
 🔹 QuickDeliver – Online Delivery System
+
 A web application for product browsing, cart management, payment options, and order tracking.
 
 🔹 Virtual OS Manager
+
 A simulator demonstrating memory management using the FIFO page replacement algorithm.
 
 🛠 Technologies Used
