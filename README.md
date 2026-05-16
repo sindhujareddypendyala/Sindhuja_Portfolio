@@ -41,6 +41,10 @@ Contact – My professional contact information
 
 📂 Projects Included
 
+🔹Real-time object Detection using Lidar and camera fusion for autonomous driving safety
+
+A driving safety system is developed using lidar sensor adata and camera images to which detect the objects, pedestrians with the accuracy and distance and make an alert for the system.
+
 🔹 Phishing URL Detection
 
 A machine learning based system that detects phishing URLs by analyzing various URL features and classifying them as malicious or legitimate.
@@ -78,6 +82,8 @@ Git
 Machine Learning
 
 R
+
+
 
 
 
