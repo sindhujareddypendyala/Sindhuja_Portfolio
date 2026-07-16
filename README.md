@@ -14,7 +14,7 @@ Hi, I'm **P. Sindhuja**, a final-year **B.Tech Data Science** student at **Nalla
 * 🎓 Final Year B.Tech Student (Data Science), NNRG
 * 🎯 Aspiring AI/ML Engineer, focused on GenAI, RAG systems, and Computer Vision
 * 💻 Full stack capable — comfortable owning a project from model to deployed UI
-* 🏆 Active hackathon participant (HackerRank Orchestrate, MSME Idea Hackathon 6.0)
+* 🏆 Active hackathon participant
 
 ---
 
@@ -38,17 +38,6 @@ An AI-powered documentation assistant that answers natural language questions ab
 
 ---
 
-### 🚗 Real-Time Object Detection using LiDAR and Camera Fusion for Autonomous Driving Safety
-Combines camera images and LiDAR point cloud data to detect vehicles and pedestrians while estimating distance in real time — demonstrating sensor fusion techniques relevant to production autonomous vehicle safety systems.
-
-**Features:** YOLOv8-based detection · LiDAR point cloud processing · Distance estimation · Sensor fusion · Real-time visualization
-
-**Technologies:** Python · OpenCV · YOLOv8 · PyTorch · NumPy · KITTI Dataset
-
-<!-- Fill in: detection accuracy/mAP on KITTI, inference FPS -->
-📎 [Repo](https://github.com/sindhujareddypendyala/LIDAR_AND_CAMERA_FUSION) &nbsp;|&nbsp; 
-
----
 
 ### 🧠 CalmMind AI – Personal Mental Wellness Companion
 A GenAI-powered mental wellness assistant built during my internship, providing supportive AI conversations, guided wellness activities, mood tracking, and personalized recommendations.
@@ -59,6 +48,18 @@ A GenAI-powered mental wellness assistant built during my internship, providing 
 
 <!-- Fill in: number of conversation flows / mood states supported, any usage stats -->
 📎 [Repo](https://github.com/sindhujareddypendyala/ClamMind_AI_Agent) &nbsp;|&nbsp; 🚀 [Live Demo](https://clammind-ai-agent.vercel.app/)
+
+---
+
+### 🚗 Real-Time Object Detection using LiDAR and Camera Fusion for Autonomous Driving Safety
+Combines camera images and LiDAR point cloud data to detect vehicles and pedestrians while estimating distance in real time — demonstrating sensor fusion techniques relevant to production autonomous vehicle safety systems.
+
+**Features:** YOLOv8-based detection · LiDAR point cloud processing · Distance estimation · Sensor fusion · Real-time visualization
+
+**Technologies:** Python · OpenCV · YOLOv8 · PyTorch · NumPy · KITTI Dataset
+
+<!-- Fill in: detection accuracy/mAP on KITTI, inference FPS -->
+📎 [Repo](https://github.com/sindhujareddypendyala/LIDAR_AND_CAMERA_FUSION) &nbsp;|&nbsp; 
 
 ---
 
@@ -112,7 +113,8 @@ A responsive web application for browsing products, managing carts, placing orde
 
 ## 💼 Internship Experience
 
-**GenAI Intern – Augur CyberX Pvt. Ltd.**
+**AI Engineer Intern – Augur CyberX Pvt. Ltd.**
+
 Built Generative AI applications and intelligent assistants — prompt engineering, LLM integration, RAG pipelines, API integration, and Streamlit deployment.
 
 ---
@@ -123,18 +125,14 @@ Built Generative AI applications and intelligent assistants — prompt engineeri
 * SQL (Advanced) – HackerRank
 * Deloitte Data Analytics Job Simulation (Forage)
 * AI & ML Virtual Internship – AICTE Eduskills
-* Google Developer Workshops
-* MongoDB Workshop
-* ServiceNow AI Platform Workshop
+* Google Developer, MongoDB, ServiceNow AI Platform Workshop
 
 ---
 
 ## 🏆 Achievements
 
 * Participant, HackerRank Orchestrate (24-hour solo AI agent hackathon)
-* Participant, MSME Idea Hackathon 6.0 (government-run innovation challenge)
-<!-- Add ranking/result once available -->
-* Built and shipped 7+ end-to-end ML/full-stack projects, from model training to deployed UI
+* Built and shipped end-to-end ML/full-stack projects, from model training to deployed UI
 
 ---
 
