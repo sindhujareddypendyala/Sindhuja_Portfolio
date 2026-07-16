@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sindhuja Pendyala — AI/ML & GenAI Engineer</title>
+<meta name="description" content="Portfolio of P. Sindhuja — AI/ML, Generative AI, Computer Vision and Full Stack projects.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<nav id="navbar">
+  <a href="#home" class="logo">SP<span class="dot">.</span></a>
+  <button id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#internships">Internships</a></li>
+    <li><a href="#certifications">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">// portfolio</p>
+    <h1><span class="grad-text">Sindhuja</span> Pendyala</h1>
+    <h2 class="role">Data Science student building AI systems that ship —<br>RAG pipelines, computer vision, and full-stack GenAI apps.</h2>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">View projects</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </div>
+
+  <div class="hero-frame" aria-hidden="true">
+    <div class="scan-line"></div>
+    <svg class="frame-svg" viewBox="0 0 320 320" width="100%" height="100%">
+      <!-- corner brackets -->
+      <path class="bracket" d="M8,60 L8,8 L60,8" />
+      <path class="bracket" d="M260,8 L312,8 L312,60" />
+      <path class="bracket" d="M312,260 L312,312 L260,312" />
+      <path class="bracket" d="M60,312 L8,312 L8,260" />
+    </svg>
+    <div class="frame-label">
+      <span class="mono">SUBJECT</span>
+      <span class="mono subject-name">P. SINDHUJA</span>
+      <div class="confidence-row">
+        <span class="mono">CONF</span>
+        <div class="confidence-bar"><div class="confidence-fill" id="confFill"></div></div>
+        <span class="mono" id="confValue">0.00</span>
+      </div>
+      <span class="mono tag-list">AI/ML · GENAI · CV · FULLSTACK</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <p class="eyebrow">// about</p>
+  <h2 class="section-title">About</h2>
+  <div class="about-grid">
+    <p class="about-lead">
+      I'm a final-year B.Tech Data Science student at Nalla Narasimha Reddy Group of Educational Societies (NNRG).
+      My work sits at the intersection of applied AI and software engineering — I build retrieval systems,
+      train and deploy models, and wire them into interfaces people can actually use.
+    </p>
+    <p class="about-lead">
+      Most recently I've been deep in Generative AI: retrieval-augmented generation, LLM-backed chatbots,
+      and agent pipelines, alongside computer vision work in autonomous driving perception. I'm looking for
+      a role — or opportunity — where I can keep building systems end to end, from model to deployed product.
+    </p>
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <p class="eyebrow">// stack</p>
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-container">
+
+    <div class="skill-box">
+      <h3 class="mono">AI / ML / GenAI</h3>
+      <ul>
+        <li>Machine Learning</li>
+        <li>Computer Vision</li>
+        <li>Natural Language Processing</li>
+        <li>RAG &amp; LangChain</li>
+        <li>Prompt Engineering</li>
+        <li>PyTorch · Scikit-learn · OpenCV · YOLOv8</li>
+      </ul>
+    </div>
+
+    <div class="skill-box">
+      <h3 class="mono">Full Stack</h3>
+      <ul>
+        <li>React · Vite</li>
+        <li>Node.js · Express.js</li>
+        <li>FastAPI</li>
+        <li>MongoDB</li>
+        <li>HTML · CSS · JavaScript</li>
+      </ul>
+    </div>
+
+    <div class="skill-box">
+      <h3 class="mono">CS Fundamentals</h3>
+      <ul>
+        <li>Data Structures &amp; Algorithms</li>
+        <li>Object-Oriented Programming</li>
+        <li>Operating Systems</li>
+        <li>DBMS · SQL</li>
+        <li>Computer Networks</li>
+      </ul>
+    </div>
+
+    <div class="skill-box">
+      <h3 class="mono">Tools &amp; Data</h3>
+      <ul>
+        <li>Git · GitHub</li>
+        <li>Jupyter · Google Colab</li>
+        <li>Pandas · NumPy</li>
+        <li>R Programming</li>
+        <li>MS Excel</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <p class="eyebrow">// projects</p>
+  <h2 class="section-title">Projects</h2>
+
+  <div class="project-grid">
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">RAG</span><span class="tag">GENAI</span>
+      </div>
+      <h3>Tech Documentation Assistant</h3>
+      <p>
+        A retrieval-augmented chatbot that answers questions about technical documentation by
+        grounding responses in retrieved source content instead of relying on model memory alone —
+        cutting down on hallucinated answers.
+      </p>
+      <ul class="project-features">
+        <li>Semantic search over ingested PDFs &amp; docs</li>
+        <li>Context-aware Q&amp;A with cited sources</li>
+        <li>Interactive chat interface</li>
+      </ul>
+      <p class="project-stack mono">Python · LangChain · FAISS/ChromaDB · HF Embeddings · Gemini/OpenAI · Streamlit</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+        <a href="#" class="proj-link">Demo →</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">CV</span><span class="tag">AUTONOMOUS DRIVING</span>
+      </div>
+      <h3>LiDAR + Camera Fusion for Driving Safety</h3>
+      <p>
+        Fuses camera images with LiDAR point clouds to detect vehicles and pedestrians and estimate
+        their distance in real time — sensor fusion techniques used in production AV safety systems.
+      </p>
+      <ul class="project-features">
+        <li>YOLOv8-based object detection</li>
+        <li>LiDAR point cloud processing &amp; distance estimation</li>
+        <li>Real-time visualization</li>
+      </ul>
+      <p class="project-stack mono">Python · OpenCV · YOLOv8 · PyTorch · NumPy · KITTI Dataset</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+        <a href="#" class="proj-link">Demo →</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">GENAI</span><span class="tag">WELLNESS</span>
+      </div>
+      <h3>CalmMind AI</h3>
+      <p>
+        A personal mental wellness companion built during my internship — supportive AI conversations,
+        guided wellness activities, mood tracking, and personalized recommendations.
+      </p>
+      <ul class="project-features">
+        <li>AI companion chat with mood tracking</li>
+        <li>Guided meditation &amp; personalized affirmations</li>
+        <li>Voice interaction</li>
+      </ul>
+      <p class="project-stack mono">Python · Streamlit · Gemini API · Groq API · SQLite</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+        <a href="#" class="proj-link">Live demo →</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">ML</span><span class="tag">SECURITY</span>
+      </div>
+      <h3>Phishing URL Detection</h3>
+      <p>
+        Classifies URLs as legitimate or phishing by extracting structural and lexical features and
+        feeding them into a supervised model, served through a live Streamlit interface.
+      </p>
+      <ul class="project-features">
+        <li>URL feature extraction</li>
+        <li>Random Forest classification</li>
+        <li>Real-time prediction UI</li>
+      </ul>
+      <p class="project-stack mono">Python · Scikit-learn · Pandas · NumPy · Streamlit</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+        <a href="#" class="proj-link">Live demo →</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">NLP</span>
+      </div>
+      <h3>Support Ticket Classification &amp; Routing</h3>
+      <p>
+        Automatically classifies customer support tickets by content and routes them to the right
+        department, cutting manual triage time in a support workflow.
+      </p>
+      <ul class="project-features">
+        <li>Text preprocessing &amp; TF-IDF vectorization</li>
+        <li>Logistic regression classifier</li>
+        <li>Automatic department routing</li>
+      </ul>
+      <p class="project-stack mono">Python · Scikit-learn · NLP · TF-IDF</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">FULL STACK</span>
+      </div>
+      <h3>QuickDeliver</h3>
+      <p>
+        An online delivery system for browsing products, managing a cart, and placing orders with
+        multiple payment options, including category filtering and order tracking.
+      </p>
+      <ul class="project-features">
+        <li>User authentication &amp; product browsing</li>
+        <li>Shopping cart &amp; order tracking</li>
+        <li>Responsive UI</li>
+      </ul>
+      <p class="project-stack mono">HTML · CSS · JavaScript · Node.js · Express.js · MongoDB</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="card-brackets" aria-hidden="true"></div>
+      <div class="project-tags">
+        <span class="tag">SYSTEMS</span>
+      </div>
+      <h3>Virtual OS Manager</h3>
+      <p>
+        An educational operating system simulator demonstrating memory management with the FIFO
+        page replacement algorithm, with a visual walkthrough of page faults and swaps.
+      </p>
+      <ul class="project-features">
+        <li>FIFO page replacement</li>
+        <li>Memory &amp; page fault visualization</li>
+      </ul>
+      <p class="project-stack mono">Java · Data Structures · Operating Systems</p>
+      <div class="project-links">
+        <a href="#" class="proj-link">Repo →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- INTERNSHIPS -->
+<section id="internships" class="section">
+  <p class="eyebrow">// experience</p>
+  <h2 class="section-title">Internships</h2>
+
+  <div class="internship-container">
+    <div class="internship-card">
+      <div class="internship-head">
+        <h3>GenAI Intern</h3>
+        <span class="mono duration">2025</span>
+      </div>
+      <p class="company">Augur CyberX Pvt. Ltd.</p>
+      <p class="description">
+        Built Generative AI applications and intelligent assistants — prompt engineering, LLM
+        integration, retrieval-augmented generation, API integration, and Streamlit deployment.
+      </p>
+    </div>
+
+    <div class="internship-card">
+      <div class="internship-head">
+        <h3>AI &amp; Machine Learning Virtual Internship</h3>
+        <span class="mono duration">Jul – Sep 2024</span>
+      </div>
+      <p class="company">AICTE Eduskills</p>
+      <p class="description">
+        Completed a virtual internship on AI and ML fundamentals — data preprocessing, model
+        training, and applied machine learning workflows through hands-on exercises.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section">
+  <p class="eyebrow">// record</p>
+  <h2 class="section-title">Certifications &amp; Achievements</h2>
+
+  <div class="cert-columns">
+    <div>
+      <h3 class="mono">Certifications</h3>
+      <ul class="cert-list">
+        <li>NPTEL — Java Programming</li>
+        <li>Artificial Intelligence Fundamentals — IBM SkillsBuild</li>
+        <li>Data Analytics Job Simulation — Deloitte (Forage)</li>
+        <li>SQL (Advanced) — HackerRank</li>
+        <li>Google Developer Workshops</li>
+        <li>MongoDB Workshop</li>
+        <li>ServiceNow AI Platform Workshop</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="mono">Achievements</h3>
+      <ul class="cert-list">
+        <li>Hackathon — RAMpage v2.6, KLH</li>
+        <li>Participant — HackerRank Orchestrate (24-hour solo AI agent hackathon)</li>
+        <li>Participant — MSME Idea Hackathon 6.0</li>
+        <li>DSA practice — LeetCode</li>
+        <li>Built 7+ end-to-end ML / full-stack projects, model to deployed UI</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <p class="eyebrow">// contact</p>
+  <h2 class="section-title">Let's talk</h2>
+  <p class="contact-lead">Open to AI/ML and software engineering roles, internships, and collaborations.</p>
+
+  <div class="contact-links">
+    <a href="mailto:sindhujareddypendyala@gmail.com" class="contact-link">
+      <span class="mono">EMAIL</span>
+      <span>sindhujareddypendyala@gmail.com</span>
+    </a>
+    <a href="https://github.com/sindhujareddypendyala/" class="contact-link" target="_blank" rel="noopener">
+      <span class="mono">GITHUB</span>
+      <span>github.com/sindhujareddypendyala</span>
+    </a>
+    <a href="https://www.linkedin.com/in/pendyala-sindhujareddy-a80129316/" class="contact-link" target="_blank" rel="noopener">
+      <span class="mono">LINKEDIN</span>
+      <span>in/pendyala-sindhujareddy</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sindhuja Pendyala</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
