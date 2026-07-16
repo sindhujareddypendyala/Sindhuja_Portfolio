@@ -4,7 +4,7 @@ Welcome to my personal developer portfolio repository!
 
 Hi, I'm **P. Sindhuja**, a final-year **B.Tech Data Science** student at **Nalla Narasimha Reddy Group of Educational Societies (NNRG)**. I'm focused on **AI/ML, Generative AI, and Full Stack Development**, and I build real, deployable applications rather than just notebooks — from RAG pipelines and sensor-fusion perception systems to production-style chatbots.
 
-💼 [Visit Portfolio](https://sindhujareddypendyala.github.io/Sindhuja_Portfolio/) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/pendyala-sindhujareddy-a80129316/) &nbsp;|&nbsp; 🐙 [GitHub](https://github.com/sindhujareddypendyala) &nbsp;|&nbsp; 📧 sindhujareddypendyala@gmail.com
+💼 [Visit Portfolio](https://sindhujareddypendyala.github.io/Sindhuja_Portfolio/) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/pendyala-sindhuja-reddy-a80129316/) &nbsp;|&nbsp; 🐙 [GitHub](https://github.com/sindhujareddypendyala) &nbsp;|&nbsp; 📧 sindhujareddypendyala@gmail.com
 
 
 ---
