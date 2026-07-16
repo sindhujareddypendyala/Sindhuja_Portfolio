@@ -1,106 +1,161 @@
-💼 Sindhuja Portfolio
+# 🌐 Sindhuja Portfolio
 
-Hi! I’m P. Sindhuja, a B.Tech Data Science student passionate about software development, problem solving, and building real-world applications.
+Welcome to my personal developer portfolio repository!
 
-This repository contains the source code for my personal developer portfolio where I showcase my skills, projects, and achievements.
+Hi, I'm **P. Sindhuja**, a final-year **B.Tech Data Science** student at **Nalla Narasimha Reddy Group of Educational Societies (NNRG)**. I'm focused on **AI/ML, Generative AI, and Full Stack Development**, and I build real, deployable applications rather than just notebooks — from RAG pipelines and sensor-fusion perception systems to production-style chatbots.
 
-👩‍💻 About Me
+💼 [LinkedIn](https://www.linkedin.com/in/pendyala-sindhujareddy-a80129316/) &nbsp;|&nbsp; 🐙 [GitHub](https://github.com/sindhujareddypendyala) &nbsp;|&nbsp; 📧 sindhujareddypendyala@gmail.com
 
-I am currently pursuing B.Tech in Data Science at
-Nalla Narasimha Reddy Group of Educational Societies.
 
-I enjoy working on:
+---
 
-Software Development
+## 👩‍💻 About Me
 
-Data Structures and Algorithms
+* 🎓 Final Year B.Tech Student (Data Science), NNRG
+* 🎯 Aspiring AI/ML Engineer, focused on GenAI, RAG systems, and Computer Vision
+* 💻 Full stack capable — comfortable owning a project from model to deployed UI
+* 🏆 Active hackathon participant (HackerRank Orchestrate, MSME Idea Hackathon 6.0)
 
-Machine Learning Projects
+---
 
-Problem Solving
-
-My goal is to become a Software Engineer in a top MNC and contribute to innovative technology solutions.
-
-🚀 Portfolio Sections
-
-My portfolio includes the following sections:
-
-Home – Introduction with my name and role
-
-About – My background and career objective
-
-Skills – Technical skills categorized into frontend, backend, core subjects, Git, and problem solving
-
-Projects – Detailed explanation of my academic and personal projects
-
-Internships – Internship experiences and learning outcomes
-
-Certifications & Achievements – Certifications and hackathons
-
-Contact – My professional contact information
-
-📂 Projects Included
-
-🔹Real-time object Detection using Lidar and camera fusion for autonomous driving safety
-
-A driving safety system is developed using lidar sensor adata and camera images to which detect the objects, pedestrians with the accuracy and distance and make an alert for the system.
-
-🔹 Phishing URL Detection
-
-A machine learning based system that detects phishing URLs by analyzing various URL features and classifying them as malicious or legitimate.
-
-🔹 Customer Support Ticket Classification and Routing
-
-An NLP-based system that automatically classifies support tickets and routes them to the appropriate department.
-
-🔹 QuickDeliver – Online Delivery System
-
-A web application for product browsing, cart management, payment options, and order tracking.
-
-🔹 Virtual OS Manager
-
-A simulator demonstrating memory management using the FIFO page replacement algorithm.
-
-🛠 Technologies Known
-
-HTML
-
-CSS
-
-JavaScript
-
-Python
-
-Java
-
-C
-
-C++
-
-Git
-
-Machine Learning
-
-R
+## 💼 Featured Projects
 
 
 
+### 📚 Tech Documentation Assistant (RAG Chatbot)
+An AI-powered documentation assistant that answers natural language questions about technical docs using Retrieval-Augmented Generation, reducing hallucinations by grounding answers in retrieved source content.
+
+**Features**
+* Document ingestion (PDFs & technical docs)
+* Semantic search using vector embeddings
+* Context-aware Q&A with source-based retrieval
+* Interactive chat interface
+
+**Technologies:** Python · LangChain · FAISS / ChromaDB · Hugging Face Embeddings · Google Gemini / OpenAI API · Streamlit
+
+<!-- Fill in: embedding model + chunk size/overlap used, retrieval latency, number/type of docs tested on, and how hallucination reduction was measured -->
+📎 [Repo](https://github.com/sindhujareddypendyala/web_knowledge_bot) &nbsp;|&nbsp; 🎥 [Demo](https://web-knowledge-bot.vercel.app/)
+
+---
+
+### 🚗 Real-Time Object Detection using LiDAR and Camera Fusion for Autonomous Driving Safety
+Combines camera images and LiDAR point cloud data to detect vehicles and pedestrians while estimating distance in real time — demonstrating sensor fusion techniques relevant to production autonomous vehicle safety systems.
+
+**Features:** YOLOv8-based detection · LiDAR point cloud processing · Distance estimation · Sensor fusion · Real-time visualization
+
+**Technologies:** Python · OpenCV · YOLOv8 · PyTorch · NumPy · KITTI Dataset
+
+<!-- Fill in: detection accuracy/mAP on KITTI, inference FPS -->
+📎 [Repo](https://github.com/sindhujareddypendyala/LIDAR_AND_CAMERA_FUSION) &nbsp;|&nbsp; 
+
+---
+
+### 🧠 CalmMind AI – Personal Mental Wellness Companion
+A GenAI-powered mental wellness assistant built during my internship, providing supportive AI conversations, guided wellness activities, mood tracking, and personalized recommendations.
+
+**Features:** AI Companion Chat · Mood Tracking · Guided Meditation · Personalized Affirmations · Voice Interaction
+
+**Technologies:** Python · Streamlit · Gemini API · Groq API · SQLite · Prompt Engineering
+
+<!-- Fill in: number of conversation flows / mood states supported, any usage stats -->
+📎 [Repo](https://github.com/sindhujareddypendyala/ClamMind_AI_Agent) &nbsp;|&nbsp; 🚀 [Live Demo](https://clammind-ai-agent.vercel.app/)
+
+---
+
+### 🛡️ Phishing URL Detection System
+Predicts whether a URL is legitimate or phishing by extracting URL-based features and classifying them with supervised learning.
+
+**Features:** URL feature extraction · Real-time prediction · Interactive Streamlit interface
+
+**Technologies:** Python · Scikit-learn · Pandas · NumPy · Streamlit
+
+<!-- Fill in: model accuracy/precision/recall on test set -->
+📎 [Repo](https://github.com/sindhujareddypendyala/phishing_url_detection_system) &nbsp;|&nbsp; 
+
+---
+
+### 🎫 Customer Support Ticket Classification & Routing
+An NLP system that automatically categorizes customer support tickets and routes them to the correct department.
+
+**Features:** Text preprocessing · TF-IDF vectorization · Automatic classification · Department routing
+
+**Technologies:** Python · Scikit-learn · NLP · TF-IDF · Logistic Regression
+
+<!-- Fill in: F1-score, number of categories routed across -->
+📎 [Repo](https://github.com/sindhujareddypendyala/Customer_Ticket_classification_System)
+
+---
+
+### 📦 QuickDeliver – Online Delivery System
+A responsive web application for browsing products, managing carts, placing orders, and tracking deliveries.
+
+**Features:** User authentication · Product browsing · Shopping cart · Order tracking · Responsive UI
+
+**Technologies:** HTML · CSS · JavaScript · Node.js · Express.js · MongoDB
 
 
-📈 Future Improvements
+---
 
-Add LeetCode progress tracker
+## 🛠 Technical Skills
 
-Add GitHub contribution stats
+**Languages:** Python · Java · C · C++ · JavaScript · R
 
-Improve UI with animations
+**AI / ML:** Machine Learning · Computer Vision · NLP · RAG · LangChain · Scikit-learn · PyTorch · OpenCV · YOLOv8 · Prompt Engineering
 
-Add project demo videos
+**Web Development:** HTML · CSS · JavaScript · React · Vite · Node.js · Express.js · FastAPI · MongoDB
 
-📬 Contact
+**Tools & Platforms:** Git · GitHub · VS Code · Jupyter Notebook · Google Colab
 
- Email: sindhujareddypendyala@gmail.com
- 
- GitHub: https://github.com/sindhujareddypendyala/
- 
- LinkedIn: https://www.linkedin.com/in/pendyala-sindhujareddy-a80129316/
+**Core Subjects:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
+
+---
+
+## 💼 Internship Experience
+
+**GenAI Intern – Augur CyberX Pvt. Ltd.**
+Built Generative AI applications and intelligent assistants — prompt engineering, LLM integration, RAG pipelines, API integration, and Streamlit deployment.
+
+---
+
+## 📜 Certifications
+
+* NPTEL – Java Programming
+* SQL (Advanced) – HackerRank
+* Deloitte Data Analytics Job Simulation (Forage)
+* AI & ML Virtual Internship – AICTE Eduskills
+* Google Developer Workshops
+* MongoDB Workshop
+* ServiceNow AI Platform Workshop
+
+---
+
+## 🏆 Achievements
+
+* Participant, HackerRank Orchestrate (24-hour solo AI agent hackathon)
+* Participant, MSME Idea Hackathon 6.0 (government-run innovation challenge)
+<!-- Add ranking/result once available -->
+* Built and shipped 7+ end-to-end ML/full-stack projects, from model training to deployed UI
+
+---
+
+## 🎯 Current Focus
+
+Generative AI · AI Agents · RAG Applications · Computer Vision · MLOps · Advanced DSA
+
+---
+
+## 📈 Planned Improvements
+
+* [ ] Add project demo videos
+* [ ] Add GitHub contribution stats (github-readme-stats)
+* [ ] Add LeetCode/Codeforces stats
+* [ ] Add downloadable resume
+* [ ] Deploy remaining projects live
+
+---
+
+## 📫 Connect With Me
+
+📧 [sindhujareddypendyala@gmail.com](mailto:sindhujareddypendyala@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/pendyala-sindhujareddy-a80129316/) &nbsp;|&nbsp; 🐙 [GitHub](https://github.com/sindhujareddypendyala)
+
+⭐ If you like my projects, feel free to star the repositories and connect with me — always excited to collaborate on AI, ML, and GenAI projects.
