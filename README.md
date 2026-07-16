@@ -117,14 +117,14 @@ A responsive web application for browsing products, managing carts, placing orde
 
 Built Generative AI applications and intelligent assistants — prompt engineering, LLM integration, RAG pipelines, API integration, and Streamlit deployment.
 
----
+**AI & ML Virtual Internship – AICTE Eduskills**
 
+Completed a structured ML program covering data preprocessing, model training, evaluation and deployment
 ## 📜 Certifications
 
 * NPTEL – Java Programming
 * SQL (Advanced) – HackerRank
 * Deloitte Data Analytics Job Simulation (Forage)
-* AI & ML Virtual Internship – AICTE Eduskills
 * Google Developer, MongoDB, ServiceNow AI Platform Workshop
 
 ---
