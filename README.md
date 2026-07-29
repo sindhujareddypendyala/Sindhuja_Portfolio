@@ -103,9 +103,9 @@ A responsive web application for browsing products, managing carts, placing orde
 
 **AI / ML:** Machine Learning · Computer Vision · NLP · RAG · LangChain · Scikit-learn · PyTorch · OpenCV · YOLOv8 · Prompt Engineering
 
-**Web Development:** HTML · CSS · JavaScript · React · Vite · Node.js · Express.js · FastAPI · MongoDB
+**Web Development:** HTML · CSS · JavaScript · React · Vite · Node.js  · FastAPI · MongoDB
 
-**Tools & Platforms:** Git · GitHub · VS Code · Jupyter Notebook · Google Colab
+**Tools & Platforms:** Git · GitHub · VS Code 
 
 **Core Subjects:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
 
@@ -120,6 +120,7 @@ Built Generative AI applications and intelligent assistants — prompt engineeri
 **AI & ML Virtual Internship – AICTE Eduskills**
 
 Completed a structured ML program covering data preprocessing, model training, evaluation and deployment
+
 ## 📜 Certifications
 
 * NPTEL – Java Programming
@@ -132,6 +133,7 @@ Completed a structured ML program covering data preprocessing, model training, e
 ## 🏆 Achievements
 
 * Participant, HackerRank Orchestrate (24-hour solo AI agent hackathon)
+* Participated in RAMPage Hackathon(24 hour Hackathon)
 * Built and shipped end-to-end ML/full-stack projects, from model training to deployed UI
 
 ---
