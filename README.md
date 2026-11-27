@@ -237,15 +237,6 @@ An NLP-based application designed to automatically classify customer support tic
 
 ---
 
-## 📊 GitHub Activity
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=sindhujareddypendyala)](https://github.com/sindhujareddypendyala)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sindhujareddypendyala&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sindhujareddypendyala&layout=compact&hide_border=true)
-
----
 
 ## 🤝 Let's Connect
 
